@@ -1,6 +1,6 @@
 const STORAGE_KEY = "farm-ledger-records";
 const DOWNLOADS_MANIFEST = "downloads.json?v=19";
-const CONTACT_EMAIL = "info@vdmfarming.co.za";
+const CONTACT_EMAIL = "Info@farmingledger.co.za";
 
 const starterRecords = [
   {
